@@ -1,0 +1,1 @@
+tbh is a fairly recent meme that consists of a tiny creature being excited, in the mod it fits in with other Minecraft totems, it's crafted with four fireworks surrounding a carved pumpkin core. Upon being right-clicked tbh will say its iconic catchphrase: "Yippee!" and will release a cloud of confetti, how charming.
