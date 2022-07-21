@@ -1,4 +1,3 @@
-# tbh
 ![tbh.png](tbh.png)
 
 tbh is a fairly recent meme that consists of a tiny creature excitedly saying "Yippee",
