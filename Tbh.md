@@ -15,6 +15,4 @@ Upon being right-clicked tbh will say its iconic catchphrase releasing a cloud o
 ![tbh_crafting.png](tbh_crafting.png)
 
 If you want to get your hands on tbh, it's as simple as crafting any item.
-To obtain it you have to surround a `Carved Pumpkin` core that gives the creature its personality with `4 Firework Rockets`
-
-
+To obtain it you have to surround a `Carved Pumpkin` core that gives the creature its personality with `4 Firework Rockets`, used by tbh to create its confetti.
