@@ -2,10 +2,10 @@
 
 ### Items
 - [[Tbh|Tbh]]
-- [[Moyai_statue|Moyai statue]]
+- [[Moyai statue|Moyai_statue]]
 - [[Discs|Discs]]
 
 ### Blocks
-- [[Whoopee_Cushion|Whoopee Cushion]]
-- [[Taco_bell|Taco bell]]
+- [[Whoopee Cushion|Whoopee_Cushion]]
+- [[Taco bell|Taco_bell]]
 - [[Weight|Weight]]
