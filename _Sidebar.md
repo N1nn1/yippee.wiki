@@ -9,3 +9,6 @@
 - [[Whoopee Cushion|Whoopee_Cushion]]
 - [[Taco bell|Taco_bell]]
 - [[Weight|Weight]]
+
+### Effects
+- [[Flattened|Flattened]]
