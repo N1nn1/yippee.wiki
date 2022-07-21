@@ -1,0 +1,1 @@
+![weight_crafting.png](weight_crafting.png)

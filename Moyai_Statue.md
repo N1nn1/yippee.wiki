@@ -1,0 +1,1 @@
+Moyai statues are new treasure items that have a 1/2 chance of being found in jungle temple chests. These ancient relics are filled with the power of the civilizations that sculpted them and when they are clicked by the player, they release some of that power in a sudden burst that sounds awfully like the "Vine boom" sound effect, weird huh?

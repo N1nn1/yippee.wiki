@@ -1,5 +1,4 @@
 # Welcome to the **Yippee** wiki!
-
 Yippee is a not too serious minecraft mod that plans on adding many meme related features in a believable way.
 
 ## About the wiki

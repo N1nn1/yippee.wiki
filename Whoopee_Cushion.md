@@ -1,0 +1,3 @@
+The Whoopee cushion is a new type of block crafted with four leather in a donut shape, it essentially acts like pressure plate but with a few exceptions. It activates when entities collide with it and gives out a redstone output, but it can also be placed in all different directions and can even be waterlogged. As you may guess, this block's main function is another one, when the victim steps on one the cushion will play an assortment of comedic noises, created by the air being forced out of its opening. In addition when these cushions are stepped on, they will also emit wind particles if on land and bubble particles if in water.
+
+![whoopee_cushion_crafting.png](whoopee_cushion_crafting.png)

@@ -1,1 +1,16 @@
-tbh is a fairly recent meme that consists of a tiny creature being excited, in the mod it fits in with other Minecraft totems, it's crafted with four fireworks surrounding a carved pumpkin core. Upon being right-clicked tbh will say its iconic catchphrase: "Yippee!" and will release a cloud of confetti, how charming.
+# tbh
+tbh is a fairly recent meme that consists of a tiny creature excitedly saying "Yippee",
+it originates from a clip of a young lad being happy about playing Fortnite while enjoying Coca-Cola.
+
+
+## In game
+In the mod, tbh is portrayed as an item, intended to fit in with the Minecraft Totem of Undying.
+Upon being right-clicked tbh will say its iconic catchphrase releasing a cloud of confetti around you, how charming.
+
+## Obtaining
+![tbh_crafting.png](tbh_crafting.png)
+
+If you want to get your hands on tbh, it's as simple as crafting any item.
+To obtain it you have to surround a `Carved Pumpkin` core that gives the creature its personality with `4 Firework Rockets`
+
+
