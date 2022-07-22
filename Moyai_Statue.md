@@ -11,4 +11,4 @@ In the mod, the Moyai statue is a non-stackable uncommon item. Upon being right-
 ## Obtaining
 ![moyai_statue_finding.png](moyai_statue_finding.png)
 
-Moyai statues are new treasure items that have a `1/2 chance` of being found in `jungle pyramid chests`.
+Moyai statues are new treasure items that have a `1/2 chance` of being found in `Jungle Pyramid chests`.

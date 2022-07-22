@@ -12,4 +12,4 @@ _just a hint: it's two Minecraft mobs.
 ## Obtaining
 ![discs_getting.png](discs_getting.png)
 
-Being damaged and broken discs these can only be `dropped by a creeper killed by a skeleton`.
+Being damaged and broken discs these can only be `dropped by a Creeper killed by a Skeleton`.

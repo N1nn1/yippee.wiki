@@ -18,6 +18,6 @@ they will also emit wind particles if on land and bubble particles if in water.
 ## Obtaining
 ![whoopee_cushion_crafting.png](whoopee_cushion_crafting.png)
 
-To get some whoopee cushions you will need `4 pieces of leather` with an `air gap in the middle` to fill the cushion up,
+To get some whoopee cushions you will need `4 pieces of Leather` with an `Air gap in the middle` to fill the cushion up,
 this will make sure that the cushion will do its job. Using this recipe you will end up with 4 of them.
 
