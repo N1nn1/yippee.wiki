@@ -6,7 +6,7 @@ This block (that could very well be sold by acme) is a stronger, heavier anvil t
 ## In game
 ![weight_usage.png](weight_usage.png)
 
-In the mod, the weight is a new falling block, that deals a lot of damage and gives entities it lands on the [flattened](Flattened.md) effect. 
+In the mod, the weight is a new falling block, that deals a lot of damage and gives entities it lands on the [flattened](Flattened) effect. 
 If this block lands onto an item and the item has nowhere to go it will destroy it.
 
 ## Obtaining
