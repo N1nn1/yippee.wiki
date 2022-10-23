@@ -1,6 +1,6 @@
 ![weight.png](weight.png)
 
-This block (that could very well be sold by acme) is a stronger, heavier anvil that does damage, but also leaves a mark...
+This block (that could very well be sold by acme) is a heavier version of the anvil that does more damage but also leaves a mark...
 
 
 ## In game

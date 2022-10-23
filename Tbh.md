@@ -7,8 +7,8 @@ it originates from a clip of a young lad being happy about playing Fortnite whil
 ## In game
 ![tbh_usage.png](tbh_usage.png)
 
-In the mod, tbh is portrayed as a non-stackable item, intended to fit in with the Minecraft Totem of Undying.
-Upon being right-clicked tbh will say its iconic catchphrase releasing a cloud of confetti around you, how charming.
+In the mod, tbh is portrayed as a non-stackable item, intended to fit in with the `Totem of Undying`.
+When right-clicked tbh will say its iconic catchphrase and release a cloud of confetti around itself, how charming.
 
 
 ## Obtaining
