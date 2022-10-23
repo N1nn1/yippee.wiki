@@ -6,7 +6,7 @@ These cushions are made specifically to prank your friends by putting them near 
 ## In game
 ![whoopee_cushion_usage.png](whoopee_cushion_usage.png)
 
-The Whoopee cushion is a new type of block,
+The whoopee cushion is a new type of block,
 it essentially acts like pressure plate, but it can also be placed in all different directions and can even be waterlogged.
 As you may guess, this block's main function is not emitting a redstone signal,
 when an entity steps the cushion it will play an assortment of comedic noises,
