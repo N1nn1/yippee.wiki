@@ -10,4 +10,4 @@ This does not change the entity's hitbox, it's just a visual change made with th
 
 ## Obtaining
 
-Currently, the only way to obtain this effect is getting squashed by a falling [Weight](Weight).
+Currently, the only way to obtain this effect is getting squashed by a falling [weight](Weight).

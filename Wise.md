@@ -1,18 +1,12 @@
-![tbh.png](tbh.png)
+![wise.png](wise.png)
 
-tbh is a fairly recent meme that consists of a tiny creature excitedly saying "Yippee",
-it originates from a clip of a young lad being happy about playing Fortnite while enjoying Coca-Cola.
-
+Wise is a new effect that is obviously inspired by the "Wise" in the wise mystical trees name.
 
 ## In game
-![tbh_usage.png](tbh_usage.png)
 
-In the mod, tbh is portrayed as a non-stackable item, intended to fit in with the `Totem of Undying`.
-When right-clicked tbh will say its iconic catchphrase and release a cloud of confetti around itself, how charming.
-
+In the mod, this effect makes the player get `5 more experience points` for each collected experience orb,
+essentially almost doubling the amount of experience they get.
 
 ## Obtaining
-![tbh_crafting.png](tbh_crafting.png)
 
-If you want to get your hands on tbh, it's as simple as crafting any item.
-To obtain it you have to surround a `Carved Pumpkin` core that gives the creature its personality with `4 Firework Rockets`, used by tbh to create its confetti.
+You can obtain this effect by drinking some [mystical sap](Mystical_Sap).
