@@ -4,4 +4,4 @@ The wise mystical tree is a very curious-looking tree with a cryptic expression 
 
 
 ## Spawning
-In the mod, the mystical tree has a rare chance of generating is any biome contained in the `is_forest` tag.
+In the mod, the mystical tree has a rare chance of generating is any biome contained in the `#minecraft:is_forest` tag.

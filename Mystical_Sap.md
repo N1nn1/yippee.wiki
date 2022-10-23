@@ -10,7 +10,7 @@ The mystical sap is an uncommon item stackable up to 16 that has two main uses:
 You can gulp down the mystical sap to get `3 hunger`, `0.2 saturation` and `2 minutes` of the [wise](Wise) effect.
 
 ### - Crafting
-This item is used in conjunction with normal oak blocks to craft all the [mystical oak blocks](Mystical_Oak_Blocks).
+This item is used in conjunction with normal `oak blocks` to craft all the [mystical oak blocks](Mystical_Oak_Blocks).
 
 ## Obtaining
 
