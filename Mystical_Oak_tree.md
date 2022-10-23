@@ -1,18 +1,7 @@
-![tbh.png](tbh.png)
+![mystical_tree.png](mystical_tree.png)
 
-tbh is a fairly recent meme that consists of a tiny creature excitedly saying "Yippee",
-it originates from a clip of a young lad being happy about playing Fortnite while enjoying Coca-Cola.
-
-
-## In game
-![tbh_usage.png](tbh_usage.png)
-
-In the mod, tbh is portrayed as a non-stackable item, intended to fit in with the `Totem of Undying`.
-When right-clicked tbh will say its iconic catchphrase and release a cloud of confetti around itself, how charming.
+The wise mystical tree is a very curious-looking tree with a cryptic expression that is told to be enlightened with wisdom.
 
 
-## Obtaining
-![tbh_crafting.png](tbh_crafting.png)
-
-If you want to get your hands on tbh, it's as simple as crafting any item.
-To obtain it you have to surround a `Carved Pumpkin` core that gives the creature its personality with `4 Firework Rockets`, used by tbh to create its confetti.
+## Spawning
+In the mod, the mystical tree has a rare chance of generating is any biome contained in the `is_forest` tag.

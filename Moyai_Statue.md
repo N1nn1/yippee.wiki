@@ -1,7 +1,7 @@
 ![moyai_statue.png](moyai_statue.png)
 
 This Moyai statue is inspired by two memes at once, the first one is the 🗿 emoji while the second one is the iconic vine boom sound effect.
-These ancient relics are filled with the power of the past civilizations that sculpted them and will release some of it when commanded by the player to do so
+These ancient relics are filled with the power of the past civilizations that sculpted them and will release some of it when commanded by the player to do so.
 
 ## In game
 
